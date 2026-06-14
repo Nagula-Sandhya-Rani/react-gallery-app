@@ -1,0 +1,21 @@
+.container {
+  padding: 20px;
+  font-family: 'Roboto';
+}
+.image {
+  width: 80%;
+  border-radius: 15px;
+}
+.thumbnail-list {
+  list-style-type: none;
+  margin-left: 0;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+}
+.title {
+  font-size: 20px;
+}
+.image-by {
+  font-size: 12px;
+}
